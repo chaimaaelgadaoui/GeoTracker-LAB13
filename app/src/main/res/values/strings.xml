@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MapApplication</string>
+    <string name="btn_show_map">Afficher la Carte</string>
+    <string name="location_label_default">Position actuelle...</string>
+    <string name="location_format">Lat: %1$.6f | Lng: %2$.6f</string>
+    <string name="pos_sent">Position envoyée</string>
+    <string name="error_msg">Erreur: %1$s</string>
+</resources>
